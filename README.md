@@ -68,3 +68,31 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+# npm install firebase
+# npm install react-router-dom
+
+
+# firebase 앱
+https://console.firebase.google.com/u/0/project/kdc-react-firebase-35531/authentication/users?hl=ko&fb_gclid=Cj0KCQjw35bIBhDqARIsAGjd-cazT3NsDKY3s8ibkTBw2JA1pne_ymwjMio8eYHTdqrp56p8fqueqlcaAqfNEALw_wcB&fb_utm_campaign=pmax_brand&fb_utm_content=apac_kr&fb_utm_medium=cpc&fb_utm_source=google
+
+# 사용자 로그인 DOOC
+https://firebase.google.com/docs/auth/web/password-auth?hl=ko&_gl=1*uey1os*_up*MQ..*_ga*NjM0NDY0MjMwLjE3NjIwNDM4Njg.*_ga_CW55HF8NVT*czE3NjIwNDM4NjgkbzEkZzAkdDE3NjIwNDM4NzkkajQ5JGwwJGgw
+
+# react Router
+https://reactrouter.com/home
+
+# database
+https://console.firebase.google.com/u/0/project/kdc-react-firebase-35531/database/data?hl=ko
+https://firebase.google.com/docs/firestore/manage-data/add-data?hl=ko&authuser=0&_gl=1*a0fmrv*_up*MQ..*_ga*NjM0NDY0MjMwLjE3NjIwNDM4Njg.*_ga_CW55HF8NVT*czE3NjIwNjcwMDYkbzIkZzEkdDE3NjIwNjczOTQkajYwJGwwJGgw
+
+# fileread
+https://developer.mozilla.org/en-US/docs/Web/API/FileReader
+
+# firebase storage
+https://firebase.google.com/docs/storage/web/start?authuser=0&hl=ko&_gl=1*1dm6wp5*_up*MQ..*_ga*NjM0NDY0MjMwLjE3NjIwNDM4Njg.*_ga_CW55HF8NVT*czE3NjIwODM5MjAkbzMkZzEkdDE3NjIwODU4NjgkajMyJGwwJGgw
+
+# iconfinder.com
+https://www.iconfinder.com/search?q=user
+
+# unsplash.com
